@@ -1,0 +1,8 @@
+EmployeeID,Name,Department,JoiningDate,Salary,Gender,Experience,Status
+101.0,Alice ,HR,2020-01-10,50000,F,2.0,active
+102.0,bob,Finance,2019/02/20,60000,M,3.0,Inactive
+103.0,CHARLIE,IT,"March 3, 2018",fifty thousand,M,-1.0,inactive
+104.0,David,hr,2020-15-01,70000,,5.0,Active
+105.0,Eva,Finance,,,F,4.0,active
+103.0,Charlie,IT,2018-05-05,55000,M,2.0,inactive
+,Frank,Sales,2019-07-20,65000,Male,,active
